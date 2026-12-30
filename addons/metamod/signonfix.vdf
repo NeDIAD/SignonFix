@@ -1,0 +1,5 @@
+"Metamod Plugin"
+{
+    "alias" "signonfix"
+    "file" "addons/signonfix/bin/signonfix_mm_i486.so"
+}
